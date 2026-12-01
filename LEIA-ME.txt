@@ -1,0 +1,15 @@
+Atualizacao do Capitulo 5 (Ajuste de curvas) - site osmaralessio.github.io/calculo-numerico
+
+Como publicar (GitHub, pelo navegador):
+1. Abra o repositorio osmaralessio/calculo-numerico no GitHub.
+2. Clique em "Add file" > "Upload files".
+3. Arraste para a janela TODO o conteudo desta pasta (as pastas assets, capitulos,
+   complementos, figuras e ggb, e os dois arquivos capitulos_05-...js soltos).
+   O GitHub mantem a estrutura de pastas e substitui os arquivos de mesmo nome.
+   Nao arraste este LEIA-ME.txt.
+4. Em "Commit changes", escreva "Capitulo 5: redes neurais" e confirme.
+5. Espere 1 ou 2 minutos e recarregue a pagina do Capitulo 5 (Ctrl+F5).
+
+O que muda: novo texto do Capitulo 5 (secao 5.5 Redes neurais, secao 5.3 ampliada,
+exercicios 8 a 12), aplicativo 5.4 melhorado, novo aplicativo 5.6 (rede neural),
+9 figuras novas e os dois guias em PDF. Os outros capitulos nao sao alterados.
