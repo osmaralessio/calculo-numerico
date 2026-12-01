@@ -1,0 +1,88 @@
+\documentclass[11pt,a4paper,oneside]{book}
+\input{preambulo}
+
+\begin{document}
+
+\frontmatter
+\input{capa}
+
+\tableofcontents
+
+\chapter{Apresentação}
+
+Este livro reúne textos de Cálculo Numérico preparados para a Licenciatura em Matemática, com
+uma característica central: cada método é acompanhado de um ou mais aplicativos no GeoGebra, em que
+o aluno executa o método passo a passo, confere as contas e observa a construção geométrica.
+
+\paragraph{Como usar os links.} Os quadros laranja \emph{Atividade no GeoGebra} trazem o link
+\textbf{[abrir o aplicativo]}, que abre o arquivo correspondente no GeoGebra Classic. Os quadros
+verdes \emph{Leitura complementar} abrem textos de apoio em PDF. Para que os links funcionem:
+\begin{itemize}[nosep]
+  \item mantenha o arquivo \texttt{livro.pdf} e as pastas \texttt{ggb} e \texttt{complementos} juntos,
+        na mesma pasta;
+  \item abra o PDF num leitor que permita abrir arquivos externos (Adobe Acrobat Reader, Okular,
+        SumatraPDF, Foxit). Os leitores de PDF dos navegadores costumam bloquear esses links; nesse
+        caso, abra os arquivos diretamente das pastas.
+\end{itemize}
+
+\paragraph{Organização.} O Capítulo~\ref{cap:pontoflutuante} trata da mudança de base e da
+representação dos números em ponto flutuante (padrão IEEE~754), com máquinas de 8, 16, 32 e 64 bits
+no GeoGebra, e dos erros de arredondamento e truncamento que acompanham todos os métodos seguintes. O
+Capítulo~\ref{cap:zeros} apresenta os métodos para zeros de funções (bisseção, posição falsa, ponto
+fixo, Newton-Raphson e secante) e sua relação com os laços de repetição. O
+Capítulo~\ref{cap:sistemas} trata dos sistemas lineares, com métodos
+diretos (eliminação de Gauss e fatoração $LU$) e iterativos (Gauss-Jacobi e Gauss-Seidel).  O
+Capítulo~\ref{cap:interp} trata da interpolação polinomial por três caminhos (sistema linear,
+Lagrange e Newton), que levam ao mesmo polinômio. O Capítulo~\ref{cap:ajuste} trata do ajuste de curvas
+pelo método dos mínimos quadrados, resolvido de forma direta (sistema normal) e iterativa (gradiente
+descendente), e termina com uma introdução às redes neurais, treinadas pelo mesmo gradiente descendente. O Capítulo~\ref{cap:integracao} trata da integração numérica: regras dos trapézios
+e de Simpson (simples e repetidas), extrapolação de Richardson e método de Romberg, e quadratura de
+Gauss-Legendre. O Capítulo~\ref{cap:edo} trata das soluções numéricas de equações diferenciais
+ordinárias: problemas de valor inicial (Euler, Runge-Kutta, sistemas e estabilidade) e problemas de
+valor de contorno (método do tiro e diferenças finitas). Cada capítulo termina com exercícios e respostas.
+
+\chapter{Declaração de uso de inteligência artificial}
+
+Em conformidade com a Política Institucional de Uso Responsável e Ético de Inteligência Artificial da
+Universidade Federal do Triângulo Mineiro (UFTM), declara-se que, na elaboração deste livro, foi utilizada
+a ferramenta de inteligência artificial generativa Claude, desenvolvida pela Anthropic (modelos da família
+Claude, entre eles o Claude Opus 5.5, e o Claude Code), ao longo de 2026.
+
+\paragraph{Finalidades.} A ferramenta foi utilizada como apoio:
+\begin{itemize}[nosep]
+  \item ao desenvolvimento do código da versão digital do livro (VitePress e TypeScript) e da integração
+        com os aplicativos do GeoGebra;
+  \item à organização e à estrutura dos capítulos;
+  \item à redação de versões preliminares de textos explicativos e de exemplos;
+  \item à revisão linguística do texto.
+\end{itemize}
+
+\paragraph{Procedimentos.} Todo o conteúdo gerado com o auxílio da ferramenta foi revisado criticamente
+pelo autor. As definições, os teoremas, os algoritmos e os resultados numéricos foram conferidos com a
+bibliografia de referência da disciplina e por meio da execução e do teste dos métodos implementados. Os
+aplicativos e o código foram testados na própria plataforma. Nenhum dado pessoal ou sigiloso foi fornecido
+à ferramenta.
+
+\paragraph{Justificativa.} A ferramenta foi escolhida por apoiar tanto a programação quanto a redação
+técnica em Matemática, o que permitiu ao autor concentrar seu esforço nas decisões didáticas e na
+validação do conteúdo.
+
+\paragraph{Autoria e responsabilidade.} A autoria desta obra é exclusivamente humana. As escolhas
+pedagógicas, o conteúdo matemático e a versão final do texto, do código e dos aplicativos são de inteira
+responsabilidade do autor.
+
+\begin{flushright}
+Osmar Alessio --- Uberaba, MG, 2026.
+\end{flushright}
+
+\mainmatter
+\input{capitulos/ponto_flutuante}
+\input{capitulos/zeros_de_funcoes}
+\input{capitulos/sistemas_lineares}
+\input{capitulos/interpolacao}
+\input{capitulos/ajuste_de_curvas}
+\input{capitulos/integracao_numerica}
+\input{capitulos/edo}
+\input{referencias}
+
+\end{document}
